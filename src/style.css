@@ -126,48 +126,43 @@ header{
             background-color: #645d55;
             border-radius: 20px;
         }
-    
+
 footer {
-    height: 200px;
-    background-color: #5e5e5e;
+  background-color: #5e5e5e;
+  color: #fff;
+  padding: 20px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+    .divfooter {
     display: flex;
-    flex-direction: column;
     justify-content: space-between;
-    padding: 0 20px;
-}
-
-    footer img{
-            width: 90px;
-            padding-left: 16px;
-            padding: 0;
-        }
-
-.imagennav {
-    width: 40px;
-    padding-left: 0px;
-}
-
-.divfooter {
-    height: 100%;
-    display: flex;
     align-items: center;
-    justify-content: space-between;
-}
-.contactos a {
-    color: #fff;
-    text-align: center;
-    text-decoration: none;
-    justify-content: center;
-}
-.contactos a:hover {
-    color: #aa7a4d;
-}
-    footer p {
-        text-align: center;
-        display: flex;
-        padding-bottom: 10px;
+    }
+    footer img {
+    width: 90px;
+    }
+    .contactos a {
         color: #fff;
-        font-size: 10px;
+        text-decoration: none;
+    }
+    .contactos a:hover {
+    color: #412603;
+    }
+    .imagennav { 
+        display: flex;
+    }
+    .imagennav a {
+        font-size: 2rem;
+        color: #eee;
+        text-decoration: none;;
+    }
+    footer p {
+    margin-top: 20px;
+    font-size: 11px;
+    margin-bottom: -20px;
+    color: #fff;
     }
 
 #contacto{
@@ -237,15 +232,15 @@ footer {
     gap: 20px;    
 }
 
-#menu article {
-    background-color: #645d55;
-    color: #fff;
-    width: 352px;
-    flex-direction:column;
-    padding: 10px;
-    box-sizing: border-box;
-    border-radius: 20px;
-}
+    #menu article {
+        background-color: #645d55;
+        color: #fff;
+        width: 352px;
+        flex-direction:column;
+        padding: 10px;
+        box-sizing: border-box;
+        border-radius: 20px;
+    }
     #menu article h2{
         font-size: 24px;
         text-align: center;
@@ -256,7 +251,7 @@ footer {
             border: 5px solid #645d55;
             background-color: #645d55;
             border-radius: 20px;
-        }
+    }
     #menu h2{
         width: 100%;
         font-size: 30px;
@@ -269,8 +264,7 @@ footer {
     padding: 10px;
     border-radius: 10px;
     cursor: pointer;
-}
-
+    }
     #menu article summary {
         font-weight: bold;
     }
@@ -298,7 +292,7 @@ footer {
         text-align: center;
         margin-bottom: 20px;
         color: #fff;
-}
+    }
     #promos article {
         background-color: #645d55;
         color: #fff;
@@ -319,3 +313,21 @@ footer {
             background-color: #645d55;
             border-radius: 20px;
     }
+
+.whatsapp {
+    width: 50px;
+    height: 50px;
+    position: fixed;
+    background-color: #25D366;
+    bottom: 50px;
+    right: 50px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 50px;
+    font-size: 1.7rem;
+}
+
+.whatsapp a {
+    color: #eee;
+    text-decoration: none;
+}
